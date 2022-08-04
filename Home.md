@@ -5,10 +5,10 @@ Some evidential screenshots of the projects done.
 
 # Web Scraping 
 
-My browser shows that Chrome is being controlled by automated test software. 
+Browser should show that Chrome is being controlled by automated test software. 
 
 
-**This is a result when executing $ python webscraper.py with terminal**
+**When executing $ python webscraper.py with terminal:**
 
 <img width="678" alt="Screenshot 2022-08-04 at 07 58 16" src="https://user-images.githubusercontent.com/19546253/182783531-b3c86030-26e8-4a7f-bb5e-08272a43d86a.png">
 
