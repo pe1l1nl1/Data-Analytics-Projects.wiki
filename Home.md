@@ -1,6 +1,6 @@
 Welcome to the Data-Analytics-Projects wiki!
 
-Screenshots of the projects done. 
+Some evidential screenshots of the projects done. 
 
 
 # Web Scraping 
